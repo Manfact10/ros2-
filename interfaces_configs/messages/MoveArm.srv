@@ -1,0 +1,9 @@
+# Request
+float64[3] pos
+float64 pitch
+float64 roll
+float64 hand
+int32 duration
+---
+# Response
+int32 status

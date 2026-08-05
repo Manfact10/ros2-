@@ -5,6 +5,8 @@ ROS2 小车项目源码，包含 **Gazebo 仿真** 与 **实车** 两套工作�
 ## 目录结构
 
 ```
+├── interfaces_configs/   # 接口 + 配置归档（消息定义、nav2 配置、URDF，只读速查）
+├── cpp_code/             # cpp 功能代码归档（gazebo/ 与 real/ 分开，只读速查）
 ├── gazebo_sim/   # Gazebo 仿真包
 │   ├── bme_gazebo_basics            # 小车 URDF 模型 + 差速/麦克纳姆轮运动示例
 │   ├── bme_gazebo_perception        # 感知示例（颜色追踪等）

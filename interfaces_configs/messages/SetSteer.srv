@@ -1,0 +1,6 @@
+# Request
+float64[6] angles
+int32 duration
+---
+# Response
+bool success
