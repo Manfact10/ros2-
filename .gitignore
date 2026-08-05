@@ -1,0 +1,22 @@
+# 模型权重 / 机器学习产物（用 LFS 或网盘分发）
+*.pt
+*.pth
+*.onnx
+*.task
+*.tflite
+*.pcm
+
+# 构建产物
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
